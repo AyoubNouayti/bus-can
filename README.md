@@ -64,7 +64,7 @@ Le firmware est configuré pour un débit de **500 kbit/s** (`CAN_BAUDRATE`).
 
 ## 👤 Projet
 
-Réalisé par **Ayoub Nouayti et trois amis**.
+Réalisé par **Ayoub Nouayti **.
 
 ## 📄 Crédits et licences
 
