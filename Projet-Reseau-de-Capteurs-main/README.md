@@ -10,6 +10,7 @@ trois cartes Nucleo F103RB.
 - [Firmware STM32](#firmware-stm32)
 - [IHM Qt](#ihm-qt)
 - [Test sans matériel](#test-sans-materiel)
+- [Auteur](#auteur)
 - [Dépannage](#depannage)
 
 ## Architecture
@@ -249,6 +250,10 @@ cd WORKSPACE_QT/QT_RESCAPT/ihm_rescapt
 
 Le simulateur fournit les données des trois cartes et accepte les commandes
 du moteur, le changement du mode VL6180X et la remise à zéro de l'IMU.
+
+## Auteur
+
+Ayoub Nouayti
 
 ## Fonctions de l'IHM
 
