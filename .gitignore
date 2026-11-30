@@ -1,11 +1,29 @@
-# STM32CubeIDE / Eclipse workspace and build output
-.metadata/
+# STM32CubeIDE workspace state
+WORKSPACE_RESCAPT_STM32CUBEIDE/.metadata/
+
+# Generated build output
 **/Debug/
 **/Release/
+**/build/
+*.o
+*.obj
+*.elf
+*.bin
+*.hex
+*.map
+*.log
 
-# Qt Creator generated files
-IHM_BUS_CAN/.qmake.stash
-IHM_BUS_CAN/*.pro.user
-IHM_BUS_CAN/*.pro.user.*
-IHM_BUS_CAN/tmp/
-IHM_BUS_CAN/bin/
+# Qt-generated files
+**/Makefile
+**/.qmake.stash
+**/*.pro.user*
+**/moc_*.cpp
+**/ui_*.h
+
+# Python cache
+**/__pycache__/
+*.py[cod]
+
+# Existing compiled Qt executables
+WORKSPACE_QT/EX1_BOUTON/ex1_bouton/ex1_bouton
+WORKSPACE_QT/QT_OPENGL/qt_opengl/bin/mpu9250-OpenGl
