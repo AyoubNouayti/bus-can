@@ -163,6 +163,8 @@ et doit être vérifiée selon l'anémomètre utilisé.
 
 ## IHM Qt
 
+![Capture d'écran de l'IHM Qt du réseau de capteurs](images/ihm-rescapt.png)
+
 ### Dépendances
 
 Fedora :
